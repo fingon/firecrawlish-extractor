@@ -252,7 +252,7 @@ wheels = [
 
 [[package]]
 name = "firecrawl-py"
-version = "4.57.0"
+version = "4.59.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -264,9 +264,9 @@ dependencies = [
     { name = "requests" },
     { name = "websockets" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/22/41/66a35172924c175eddda06f2aa125a0136100e7137784b0427ccd24f9e9c/firecrawl_py-4.57.0.tar.gz", hash = "sha256:df270015fd7db613b058386ba32b7b21d80f28a339fa56a120342ea9bdd133ca", size = 283054, upload-time = "2026-11-12T15:19:04.707Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/78/c0/fd561a4e0bdb152b75a3ac87b19d6ab74c22c5018dbc3f04dc7450afa962/firecrawl_py-4.59.0.tar.gz", hash = "sha256:9423ed8530ed36f42f874bb067fe4f3b060a7c38ce8150bbd9f07bbe7b7f4c23", size = 167583, upload-time = "2026-11-27T20:51:39.864Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e8/6e/8497fecd42aea1e3ada996bc56a146fbf133d0b87f81d85d594598f81fe6/firecrawl_py-4.57.0-py3-none-any.whl", hash = "sha256:3f21227eb97fc7dabbc33c6637e3544aa7febb613fc312d4e6cc9bb30367733d", size = 346258, upload-time = "2026-11-12T15:19:02.84Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/51/7f6934ed14c027174efa54d4ce250742d74334bb425f7b16f703f2f0f91d/firecrawl_py-4.59.0-py3-none-any.whl", hash = "sha256:312fdc7e35993bcd31342b9a7d35a81eccf9faaec4392fe90ae0d273951ff944", size = 182425, upload-time = "2026-11-27T20:51:38.353Z" },
 ]
 
 [[package]]
@@ -300,12 +300,12 @@ requires-dist = [
     { name = "pydantic-settings", specifier = "==2.16.3" },
     { name = "structlog", specifier = "==26.1.0" },
     { name = "trafilatura", specifier = "==2.4.0" },
-    { name = "uvicorn", specifier = "==0.54.0" },
+    { name = "uvicorn", specifier = "==0.55.0" },
 ]
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "firecrawl-py", specifier = "==4.57.0" },
+    { name = "firecrawl-py", specifier = "==4.59.0" },
     { name = "prek", specifier = "==0.5.12" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "ruff", specifier = "==0.17.6" },
@@ -913,15 +913,15 @@ wheels = [
 
 [[package]]
 name = "uvicorn"
-version = "0.54.0"
+version = "0.55.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "h11" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/da/34/30e9280707135d2cfc589dfff3cb796bd07a3aeb1a3e415ba09dd89d7bb4/uvicorn-0.54.0.tar.gz", hash = "sha256:a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620", size = 112283, upload-time = "2026-09-25T06:52:37.601Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz", hash = "sha256:b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c", size = 114540, upload-time = "2026-11-28T13:03:51.048Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/38/0c/b54a4fdd7f90a3af8b02ebc9ce6712c2c208b7926a2f7bad95c33ebbe943/uvicorn-0.54.0-py3-none-any.whl", hash = "sha256:505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf", size = 87427, upload-time = "2026-09-25T06:52:35.829Z" },
+    { url = "https://files.pythonhosted.org/packages/d2/05/3f8e143f2180eb21ed5e28b3c319143960c797c68852744c4d9116480928/uvicorn-0.55.0-py3-none-any.whl", hash = "sha256:bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d", size = 87457, upload-time = "2026-11-28T13:03:49.635Z" },
 ]
 
 [[package]]

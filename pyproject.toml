@@ -11,7 +11,7 @@ dependencies = [
     "pydantic-settings==2.16.3",
     "structlog==26.1.0",
     "trafilatura==2.4.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.55.0",
 ]
 
 [project.scripts]
@@ -19,7 +19,7 @@ firecrawlish-extractor = "firecrawlish_extractor.__main__:main"
 
 [dependency-groups]
 dev = [
-    "firecrawl-py==4.57.0",
+    "firecrawl-py==4.59.0",
     "prek==0.5.12",
     "pytest==9.2.0",
     "ruff==0.17.6",
