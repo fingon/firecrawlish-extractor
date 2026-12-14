@@ -1,8 +1,8 @@
 ARG PYTHON_BASE=python-base
 
-FROM python:3.15.2-slim AS python-base
+FROM python:3.15.3-slim AS python-base
 
-FROM ghcr.io/astral-sh/uv:0.13.14 AS uv-tools
+FROM ghcr.io/astral-sh/uv:0.13.15 AS uv-tools
 
 FROM ${PYTHON_BASE} AS builder
 
